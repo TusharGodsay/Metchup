@@ -16,15 +16,7 @@ let SocialList = [
     visitLink: "#",
   },
   {
-    iconName: "fa-brands fa-twitch",
-    visitLink: "#",
-  },
-  {
     iconName: "fa-brands fa-instagram",
-    visitLink: "#",
-  },
-  {
-    iconName: "fa-brands fa-dribbble",
     visitLink: "#",
   },
   {

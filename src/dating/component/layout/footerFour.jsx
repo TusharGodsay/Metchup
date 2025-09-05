@@ -68,7 +68,7 @@ let InfoListTwo = [
 let InfoListThree = [
   {
     pageName: "Help center",
-    pageLink: "https://meander.software/",
+    pageLink: "/",
   },
 
   {
@@ -313,9 +313,9 @@ class FooterFour extends Component {
                 <div className="footer__content text-center text-light custom-clss mt-3 mb-2">
                   <p className="custom-clsss-ftr">
                     All Rights Reserved &copy;{" "}
-                    <Link to="https://meander.software/">
+                    <Link to="/">
                       {" "}
-                      Meander Software{" "}
+                      Matchup{" "}
                     </Link>{" "}
                   </p>
                 </div>

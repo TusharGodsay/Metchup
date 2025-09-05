@@ -5,16 +5,16 @@ const Message = ({ text, user, isCurrentUser, avatar }) => {
 
   return (
     <div className="custm-img-settng d-flex">
-      {/* <img
+      <img
         src={avatar}
         alt={`${user} Avatar`}
         className="user-avatar"
         style={{
           width: "35px",
           height: "35px",
-          borderRadius: "50%",
+          borderRadius: "50%", //comment out
         }}
-      /> */}
+      />
       <div className={`message ${messageClass}`}>
         <div className="message-content">
           <div className="custom-message-text">{text}</div>

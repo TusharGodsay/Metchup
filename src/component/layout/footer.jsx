@@ -11,23 +11,11 @@ const communityTitle = "Community";
 let SocialList = [
   {
     iconName: "fa-brands fa-twitter",
-    visitLink: "#",
-  },
-  {
-    iconName: "fa-brands fa-twitch",
-    visitLink: "#",
+    visitLink: "https://x.com/tkalanpur",
   },
   {
     iconName: "fa-brands fa-instagram",
-    visitLink: "#",
-  },
-  {
-    iconName: "fa-brands fa-dribbble",
-    visitLink: "#",
-  },
-  {
-    iconName: "fa-brands fa-facebook-messenger",
-    visitLink: "#",
+    visitLink: "https://www.instagram.com/tushar_godsay/",
   },
 ];
 

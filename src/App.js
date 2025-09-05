@@ -19,7 +19,6 @@ const App = () => {
   const isOnline = useOnlineStatus();
 
 
-
   return (
     <div className="App">
       <Router>

@@ -13,6 +13,7 @@ import { useDispatch } from "react-redux";
 import { createActivity, fetchUsersByGender, getFilteredUsers } from "../../service/common-service/getuserbyGender";
 // import { getFindPartnerAPI } from "../../service/MANAGE_API/find-user-API";
 import { metriGetAllUsersAsync } from "../../service/MANAGE_SLICE/find-user-SLICE";
+import { log } from "handlebars/runtime";
 
 function FindFriendPageNew() {
   const [members, setMembers] = useState([]);
@@ -150,14 +151,45 @@ function FindFriendPageNew() {
     }, transitionDuration);
   };
 
+  // const buttonEvent = (reaction) => {
+  //   const el = document.querySelector(".photo-swiper");
+  //   if (el) {
+  //     const transitionDuration = Math.random() * 500 + 500;
+  //     el.style.transitionDuration = `${transitionDuration}ms`;
+  //     let x = Math.random() * 500 + 100;
+  //     let y = Math.random() * 1000 - 200;
+  //     let rotate = (x * y * 4e-4) / (Math.abs(x) + Math.abs(y));
+  //     if (reaction === "like") {
+  //       el.classList.toggle("like-swiper");
+  //     } else if (reaction === "dislike") {
+  //       el.classList.toggle("nope-swiper");
+  //       x *= -1;
+  //     } else if (reaction === "super_like") {
+  //       el.classList.toggle("super_like-swiper");
+  //       x = rotate = 0;
+  //       y = y < 0 ? y * 3 : -y * 3;
+  //     }
+  //     setPhotoStyle({
+  //       transform: `translate(${x}px, ${y}px) rotate(${rotate}deg)`,
+  //       opacity: 0,
+  //     });
+  //     repeat(transitionDuration * 0.8);
+  //     setTimeout(() => {
+  //       handleSwipe();
+  //     }, 400);
+  //   }
+  // };
+
   const buttonEvent = (reaction) => {
     const el = document.querySelector(".photo-swiper");
     if (el) {
       const transitionDuration = Math.random() * 500 + 500;
       el.style.transitionDuration = `${transitionDuration}ms`;
+  
       let x = Math.random() * 500 + 100;
       let y = Math.random() * 1000 - 200;
       let rotate = (x * y * 4e-4) / (Math.abs(x) + Math.abs(y));
+  
       if (reaction === "like") {
         el.classList.toggle("like-swiper");
       } else if (reaction === "dislike") {
@@ -168,31 +200,38 @@ function FindFriendPageNew() {
         x = rotate = 0;
         y = y < 0 ? y * 3 : -y * 3;
       }
+  
+      // 🔹 Animate swipe
       setPhotoStyle({
         transform: `translate(${x}px, ${y}px) rotate(${rotate}deg)`,
         opacity: 0,
       });
+  
       repeat(transitionDuration * 0.8);
+  
+      // 🔹 Only hit API if NOT dislike
+      if (reaction !== "dislike") {
+        dispatch(
+          createActivity({
+            senderUserId: userId,
+            receiverUserId: showUserByGender[currentIndex]?._id,
+            action_logs: `User ${user?._id} ${reaction} User ${showUserByGender[currentIndex]?._id}`,
+            description: `${reaction} Action`,
+            note: "",
+            mode: modeId,
+            activityType: reaction,
+          })
+        );
+      }
+  
+      // 🔹 Move to next photo after animation
       setTimeout(() => {
         handleSwipe();
       }, 400);
     }
   };
+  
 
-
-  // const buttonEvent = (reaction) => {
-  //   // Dispatch from component
-  //   dispatch(createActivity({
-  //     senderUserId: userId,
-  //     receiverUserId: showUserByGender[currentIndex]?._id,
-  //     action_logs: `User ${user?._id} ${reaction} User ${showUserByGender[currentIndex]?._id}`,
-  //     description: `${reaction} Action`,
-  //     note: "",
-  //     mode: modeId,
-  //     activityType: reaction
-  //   }));
-
-  // };
 
   const user = showUserByGender[currentIndex];
 

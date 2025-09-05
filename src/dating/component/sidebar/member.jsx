@@ -21,6 +21,7 @@ const ActiveMember = () => {
     dispatch(metriGetAllUsersAsync());
   }, [dispatch]);
 
+  console.log("showuserByGender",showuserByGender);
   
   
   return (
