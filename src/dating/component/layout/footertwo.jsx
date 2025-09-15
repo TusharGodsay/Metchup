@@ -17,7 +17,7 @@ const recentTitle = "Recent Activity";
 let SocialList = [
   {
     iconName: "fa-brands fa-twitter",
-    visitLink: "#",
+    visitLink: "https://x.com/tkalanpur",
   },
   {
     iconName: "fa-brands fa-twitch",
@@ -25,7 +25,7 @@ let SocialList = [
   },
   {
     iconName: "fa-brands fa-instagram",
-    visitLink: "#",
+    visitLink: "https://www.instagram.com/tushar_godsay/",
   },
   {
     iconName: "fa-brands fa-dribbble",
@@ -33,7 +33,7 @@ let SocialList = [
   },
   {
     iconName: "fa-brands fa-facebook-messenger",
-    visitLink: "#",
+    visitLink: "https://www.facebook.com/tushar.kalanpuriya/",
   },
 ];
 

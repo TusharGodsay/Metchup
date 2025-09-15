@@ -11,7 +11,7 @@ const communityTitle = "Community";
 let SocialList = [
   {
     iconName: "fa-brands fa-twitter",
-    visitLink: "https://twitter.com/meandersoftware?",
+    visitLink: "https://x.com/tkalanpur",
   },
   {
     iconName: "fa-brands fa-twitch",
@@ -19,7 +19,7 @@ let SocialList = [
   },
   {
     iconName: "fa-brands fa-instagram",
-    visitLink: "https://www.instagram.com/meander.software/",
+    visitLink: "https://www.instagram.com/tushar_godsay/",
   },
   {
     iconName: "fa-brands fa-dribbble",
@@ -27,7 +27,7 @@ let SocialList = [
   },
   {
     iconName: "fa-brands fa-facebook-messenger",
-    visitLink: "https://www.facebook.com/meandersoftware?mibextid=ZbWKwL",
+    visitLink: "https://www.facebook.com/tushar.kalanpuriya/",
   },
 ];
 
@@ -42,14 +42,14 @@ let InfoList = [
   },
   {
     pageName: "Business License",
-    pageLink: "https://meander.software/",
+    pageLink: "https://tushargodsay.github.io/PortFolio/#",
   },
 ];
 
 let InfoListTwo = [
   {
     pageName: "Manage Account",
-    pageLink: "https://meander.software/",
+    pageLink: "https://tushargodsay.github.io/PortFolio/#",
   },
   {
     pageName: "Privacy policy",
@@ -61,7 +61,7 @@ let InfoListTwo = [
   // },
   {
     pageName: "Membership Level",
-    pageLink: "https://meander.software/",
+    pageLink: "https://tushargodsay.github.io/PortFolio/#",
   },
 ];
 

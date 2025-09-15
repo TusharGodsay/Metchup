@@ -291,7 +291,7 @@ class FooterThree extends Component {
             <div className="footer__content text-center">
               <p className="mb-0">
                 All Rights Reserved &copy; <Link to="/"> Matchup </Link> ||
-                Design By: CodexCoder
+                Design By: Tushar Godsay
               </p>
             </div>
           </div>

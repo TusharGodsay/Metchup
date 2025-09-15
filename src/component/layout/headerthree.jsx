@@ -4,11 +4,11 @@ import { Link, NavLink } from "react-router-dom";
 let HeaderInfoList = [
   {
     iconName: "fa-solid fa-phone",
-    text: "+800-123-4567 6587",
+    text: "+91 123 456 7890",
   },
   {
     iconName: "fa-solid fa-location-dot",
-    text: "Beverley, New York 224 USA",
+    text: "Yamunanagar, India",
   },
 ];
 

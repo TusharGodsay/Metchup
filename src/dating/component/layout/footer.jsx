@@ -19,7 +19,7 @@ let SocialList = [
   },
   {
     iconName: "fa-brands fa-instagram",
-    visitLink: "#",
+    visitLink: "https://www.instagram.com/tushar_godsay/",
   },
   {
     iconName: "fa-brands fa-dribbble",
@@ -27,7 +27,7 @@ let SocialList = [
   },
   {
     iconName: "fa-brands fa-facebook-messenger",
-    visitLink: "#",
+    visitLink: "https://www.facebook.com/tushar.kalanpuriya/",
   },
 ];
 

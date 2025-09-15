@@ -4,22 +4,22 @@ import { Link, NavLink } from "react-router-dom";
 let HeaderInfoList = [
   {
     iconName: "fa-solid fa-phone",
-    text: "+800-123-4567 6587",
+    text: "+91 123 456 7890",
   },
   {
     iconName: "fa-solid fa-location-dot",
-    text: "Beverley, New York 224 USA",
+    text: "Yamunanagar, India",
   },
 ];
 
 let HeaderSocialList = [
   {
     iconName: "fa-brands fa-facebook-messenger",
-    link: "#",
+    link: "https://www.facebook.com/tushar.kalanpuriya/",
   },
   {
     iconName: "fa-brands fa-twitter",
-    link: "#",
+    link: "https://x.com/tkalanpur",
   },
   {
     iconName: "fa-brands fa-vimeo-v",

@@ -12,7 +12,7 @@ const infotitle = "Our Information";
 const SocialList = [
   {
     iconName: "fa-brands fa-twitter",
-    visitLink: "https://twitter.com/",
+    visitLink: "https://x.com/tkalanpur",
   },
   // {
   //   iconName: "fa-brands fa-twitch",
@@ -20,7 +20,7 @@ const SocialList = [
   // },
   {
     iconName: "fa-brands fa-instagram",
-    visitLink: "https://www.instagram.com/",
+    visitLink: "https://www.instagram.com/tushar_godsay/",
   },
   // {
   //   iconName: "fa-brands fa-dribbble",
@@ -28,7 +28,7 @@ const SocialList = [
   // },
   {
     iconName: "fa-brands fa-facebook-messenger",
-    visitLink: "https://www.facebook.com/",
+    visitLink: "https://www.facebook.com/tushar.kalanpuriya/",
   },
 ];
 
@@ -179,7 +179,7 @@ const FooterFour = () => {
                             <li key={i}>
                               <Link
                                 to={
-                                  val.pageLink === "https://meander.software/"
+                                  val.pageLink === "https://tushargodsay.github.io/PortFolio/#"
                                     ? val.pageLink
                                     : `/${getKey()}${val.pageLink}`
                                 }
@@ -209,7 +209,7 @@ const FooterFour = () => {
                             <li key={i}>
                               <Link
                                 to={
-                                  val.pageLink === "https://meander.software/"
+                                  val.pageLink === "https://tushargodsay.github.io/PortFolio/#"
                                     ? val.pageLink
                                     : `/${getKey()}${val.pageLink}`
                                 }
@@ -279,7 +279,7 @@ const FooterFour = () => {
         <div className="footer__content text-center text-light custom-clss mt-3 mb-2">
           <p className="custom-clsss-ftr" style={{ paddingBottom: "10px" }}>
             All Rights Reserved &copy; {currentYear}{" "}
-            <Link to="https://meander.software/">Meander Software </Link>{" "}
+            <Link to="https://meander.software/">Matchup </Link>{" "}
           </p>
         </div>
       </div>

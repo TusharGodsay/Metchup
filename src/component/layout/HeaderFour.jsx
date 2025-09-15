@@ -18,11 +18,11 @@ import { BASE_URL } from "../../base";
 let HeaderInfoList = [
   {
     iconName: "fa-solid fa-phone",
-    text: "(+ 1) 455-4345455",
+    text: "(+ 91) 123 456 7890",
   },
   {
     iconName: "fa-solid fa-location-dot",
-    text: "Rochester, New York, United States",
+    text: "Yamunanagar, India",
   },
 ];
 
@@ -30,17 +30,17 @@ let HeaderSocialList = [
   {
     iconName: "fa-brands fa-facebook-f",
     text: "Facebook",
-    link: "https://www.facebook.com/",
+    link: "https://www.facebook.com/tushar.kalanpuriya/",
   },
   {
     iconName: "fa-brands fa-instagram",
     text: "Instagram",
-    link: "https://www.instagram.com/",
+    link: "https://www.instagram.com/tushar_godsay/",
   },
   {
     iconName: "fa-brands fa-youtube",
     text: "Youtube",
-    link: "https://www.youtube.com/",
+    link: "https://www.youtube.com/@Tushar_Godsay0",
   },
 ];
 
